@@ -1480,6 +1480,7 @@ Software that does not fit in another section.
 - [Wishlist](https://github.com/cmintey/wishlist) - Wishlist application that you can share with your friends and family. `MIT` `Docker/K8S`
 - [Yamtrack](https://github.com/FuzzyGrim/Yamtrack) `⚠` - Media tracker for movies, tv shows, anime, manga, video games and books. ([Demo](https://github.com/FuzzyGrim/Yamtrack?tab=readme-ov-file#demo)) `AGPL-3.0` `Docker/Python`
 - [Zero-TOTP](https://zero-totp.com) - Complete, reliable, secure and zero-trust webapp based on zero-knowledge encryption to store your TOTP codes. ([Source Code](https://github.com/SeaweedbrainCY/zero-totp)) `GPL-3.0` `Docker`
+- [万能工具箱 / Free Online Toolbox](https://tyr1105.github.io/) - Collection of 14+ free online tools (PDF, image editing, QR code, developer tools, chart maker, invoice generator, resume builder, and more). 100% client-side processing, no registration, privacy-first. All tools are open source. ([Source Code](https://github.com/tyr1105)) `MIT` `Javascript`
 
 
 ### Money, Budgeting & Management
